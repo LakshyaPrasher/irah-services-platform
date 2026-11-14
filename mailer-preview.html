@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IRAH · Awareness Mailers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  @font-face { font-family:'Playfair Display'; font-style:normal; font-weight:400 900; src:url('assets/fonts/playfair-display-var.woff2') format('woff2'); }
+  @font-face { font-family:'Playfair Display'; font-style:italic; font-weight:400 900; src:url('assets/fonts/playfair-display-italic-var.woff2') format('woff2'); }
+  @font-face { font-family:'Inter'; font-style:normal; font-weight:300 700; src:url('assets/fonts/inter-var.woff2') format('woff2'); }
+
+  :root{
+    --ink:#0B1B33; --navy:#13294B; --gold:#B4884A; --gold-soft:#D8BE8C;
+    --muted:#59647A; --hair:rgba(11,27,51,.13);
+    --serif:'Playfair Display',Georgia,serif; --sans:'Inter','Segoe UI',Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:#F5F1E8; color:var(--ink); font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1240px; margin:0 auto; padding:44px 32px 90px}
+
+  header{display:flex; align-items:center; justify-content:space-between; gap:24px; padding-bottom:24px; border-bottom:1px solid var(--hair)}
+  .brand{display:flex; align-items:center; gap:12px}
+  .brand img{width:42px; height:42px}
+  .brand b{display:block; font-size:24px; font-weight:800; line-height:1; letter-spacing:.005em}
+  .brand span{display:block; margin-top:5px; font-size:8.5px; font-weight:600; letter-spacing:.34em; color:var(--navy); text-transform:uppercase}
+  .tag{text-align:right; font-size:9px; font-weight:600; letter-spacing:.24em; line-height:1.9; color:var(--navy); text-transform:uppercase}
+
+  .hero{padding:40px 0 34px; max-width:800px}
+  .kicker{font-size:10px; font-weight:700; letter-spacing:.28em; text-transform:uppercase; color:#96702F}
+  h1{margin:14px 0 0; font-family:var(--serif); font-size:52px; font-weight:600; line-height:1.05; letter-spacing:-.022em}
+  h1 em{font-style:italic; font-weight:500; color:var(--navy)}
+  .hero p{margin:14px 0 0; font-size:15.5px; font-weight:400; line-height:1.55; color:#47526A}
+  .live{display:inline-flex; align-items:center; gap:8px; margin-top:16px; font-size:10px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:#8F6A2B}
+  .live i{width:7px; height:7px; border-radius:50%; background:#B4884A; box-shadow:0 0 0 4px rgba(180,136,74,.18); animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(180,136,74,.16)}50%{box-shadow:0 0 0 7px rgba(180,136,74,.06)}}
+
+  .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:30px}
+  .item{display:block; text-decoration:none; color:inherit}
+  .frame{
+    position:relative; width:100%; aspect-ratio:1/1; overflow:hidden; background:#FAF7F0;
+    border:1px solid var(--hair); border-radius:4px;
+    box-shadow:0 24px 50px -34px rgba(11,27,51,.5);
+    transition:transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease;
+  }
+  .item:hover .frame{transform:translateY(-4px); box-shadow:0 34px 60px -34px rgba(11,27,51,.6)}
+  .frame iframe{position:absolute; top:0; left:0; width:1080px; height:1080px; border:0; transform-origin:0 0}
+  .meta{display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding:13px 2px 0}
+  .meta b{font-size:15px; font-weight:600}
+  .meta span{font-size:9px; font-weight:700; letter-spacing:.18em; color:var(--gold); text-transform:uppercase; white-space:nowrap}
+  footer{margin-top:54px; padding-top:20px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; gap:24px; font-size:11px; color:var(--muted)}
+  footer b{color:var(--ink); font-weight:600}
+  @media (max-width:900px){ .grid{grid-template-columns:1fr} h1{font-size:40px} .tag{display:none} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <img src="assets/images/logo.png" alt="">
+      <div><b>IRAH</b><span>Services LLP</span></div>
+    </div>
+    <div class="tag">Disciplined steps<br>for a secure tomorrow</div>
+  </header>
+
+  <section class="hero">
+    <div class="kicker">Insights &amp; Awareness · Financial Journey</div>
+    <h1>The mailer series, <em>reimagined.</em></h1>
+    <p>Six awareness guides rebuilt as one editorial system: a real photograph for every topic, the full guidance of the original mailers, large gold icon chips and bolder type. These frames are live — the guide animates in, and the photograph keeps a slow, subtle drift.</p>
+    <div class="live"><i></i> Live preview · click any guide to open it full size</div>
+  </section>
+
+  <section class="grid" id="grid">
+    <a class="item" href="mailers/emergency-fund.html" target="_blank" rel="noopener">
+      <div class="frame"><iframe src="mailers/emergency-fund.html" scrolling="no" title="Emergency & Medical Fund"></iframe></div>
+      <div class="meta"><b>Emergency &amp; Medical Fund</b><span>Protection &amp; Risk</span></div>
+    </a>
+    <a class="item" href="mailers/medical-insurance.html" target="_blank" rel="noopener">
+      <div class="frame"><iframe src="mailers/medical-insurance.html" scrolling="no" title="Medical Insurance"></iframe></div>
+      <div class="meta"><b>Medical Insurance</b><span>Protection &amp; Risk</span></div>
+    </a>
+    <a class="item" href="mailers/term-insurance.html" target="_blank" rel="noopener">
+      <div class="frame"><iframe src="mailers/term-insurance.html" scrolling="no" title="Term Insurance"></iframe></div>
+      <div class="meta"><b>Term Insurance</b><span>Protection &amp; Risk</span></div>
+    </a>
+    <a class="item" href="mailers/family-asset-register.html" target="_blank" rel="noopener">
+      <div class="frame"><iframe src="mailers/family-asset-register.html" scrolling="no" title="Family Asset Register"></iframe></div>
+      <div class="meta"><b>Family Asset Register</b><span>Legacy &amp; Succession</span></div>
+    </a>
+    <a class="item" href="mailers/nominations-succession.html" target="_blank" rel="noopener">
+      <div class="frame"><iframe src="mailers/nominations-succession.html" scrolling="no" title="Nominations & Succession"></iframe></div>
+      <div class="meta"><b>Nominations &amp; Succession</b><span>Legacy &amp; Succession</span></div>
+    </a>
+    <a class="item" href="mailers/card-safety.html" target="_blank" rel="noopener">
+      <div class="frame"><iframe src="mailers/card-safety.html" scrolling="no" title="Credit & Debit Card Safety"></iframe></div>
+      <div class="meta"><b>Credit &amp; Debit Card Safety</b><span>Digital &amp; Financial Safety</span></div>
+    </a>
+  </section>
+
+  <footer>
+    <div><b>Hari Kant Prasher</b> · Managing Director &amp; Partner</div>
+    <div>harikant.irah@gmail.com · 8558822528</div>
+  </footer>
+</div>
+<script>
+  function fit() {
+    document.querySelectorAll('.frame').forEach(function (f) {
+      var s = f.clientWidth / 1080;
+      var fr = f.querySelector('iframe');
+      if (fr) fr.style.transform = 'scale(' + s + ')';
+    });
+  }
+  window.addEventListener('resize', fit);
+  document.fonts.ready.then(fit);
+  fit();
+</script>
+</body>
+</html>

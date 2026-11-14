@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRAH · Medical Insurance</title>
+<link rel="stylesheet" href="mailer.css">
+<script>
+if (window.self !== window.top) {
+  document.documentElement.classList.add('in-iframe');
+} else {
+  function fitStandalone() {
+    var m = document.querySelector('.mail');
+    if (!m) return;
+    var avail = Math.min(window.innerWidth - 32, 1080);
+    if (avail < 1080) {
+      var s = Math.max(0.28, avail / 1080);
+      m.style.transformOrigin = 'top center';
+      m.style.transform = 'scale(' + s.toFixed(4) + ')';
+      m.style.marginBottom = Math.round((s - 1) * 1080) + 'px';
+    } else {
+      m.style.transform = '';
+      m.style.marginBottom = '';
+    }
+  }
+  window.addEventListener('DOMContentLoaded', fitStandalone);
+  window.addEventListener('resize', fitStandalone);
+}
+</script>
+</head>
+<body>
+<main class="mail">
+  <div class="topbar"></div>
+
+  <header class="masthead">
+    <div class="lockup">
+      <img src="../assets/images/logo.png" alt="IRAH Services LLP">
+      <div>
+        <div class="lockup-name">IRAH</div>
+        <div class="lockup-sub">Services LLP</div>
+      </div>
+    </div>
+    <div class="series">
+      <div class="series-rule"></div>
+      <div class="series-txt">Disciplined steps<br>for a secure tomorrow</div>
+    </div>
+  </header>
+  <div class="masthead-rule"></div>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">Protection &amp; Risk</div>
+      <h1 style="font-size:64px">Medical Insurance</h1>
+      <p class="standfirst">Stay protected, and focus on what truly matters. A comprehensive health insurance cover lets treatment decisions stay medical — never financial.</p>
+    </div>
+    <figure class="hero-photo">
+      <div class="hero-photo-clip"><img src="../assets/images/mailers/photos/02-medical-insurance.jpg" alt=""></div>
+    </figure>
+  </section>
+
+  <section class="body">
+
+    <div class="principle">
+      <div class="p-fig"><b>₹40–50<small>L</small></b><span>recommended family cover, expandable</span></div>
+      <div class="p-copy"><span class="k">The principle</span><p>Adequate health cover ensures you and your family receive the <strong>best medical care without financial stress</strong>. Review the sum insured as medical costs rise.</p></div>
+    </div>
+    <div class="sec-row">
+      <div class="sec"><span class="sec-num">01</span><h2>Two moves, every year</h2><span class="sec-line"></span></div>
+      <div class="cards" style="grid-template-columns:repeat(2,1fr)"><div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.8h16a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-13a1 1 0 0 1 1-1zM8 3.4v4M16 3.4v4M3 9.8h18M7.6 13.4h2M12.4 13.4h2M7.6 16.8h2M12.4 16.8h2"/></svg></span><div><h4>Pay the premium on schedule</h4><p>Timely renewal keeps cover active and benefits intact.</p></div></div><div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.2v13.6M5.2 12h13.6"/></svg></span><div><h4>Lift cover to ₹50 lakh</h4><p>Increase the base cover, or add a top-up / super top-up.</p></div></div></div>
+    </div>
+    <div class="sec-row">
+      <div class="sec"><span class="sec-num">02</span><h2>Key features to consider</h2><span class="sec-line"></span></div>
+      <div class="cards" style="grid-template-columns:repeat(3,1fr)"><div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5.4h10M7 9.4h10M14.6 5.4c2.6 0 4 1.8 4 4s-1.4 4-4 4H7.6l6.6 6.2"/></svg></span><div><h4>Coverage amount</h4><p>Base cover with a total expandable limit of ₹40–50 lakh.</p></div></div><div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6a8.4 8.4 0 1 0 0 16.8 8.4 8.4 0 0 0 0-16.8zM12 7.8a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 0 0 0-8.4z"/></svg></span><div><h4>Minor deductible</h4><p>₹25,000–₹1,00,000 deductible reduces the premium cost.</p></div></div><div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.4l7.4 2.9v5.5c0 4.5-3.1 7.5-7.4 8.4-4.3-.9-7.4-3.9-7.4-8.4V6.3zM8.8 12l2.2 2.2 4.2-4.4"/></svg></span><div><h4>Top-up / super top-up</h4><p>Enhances coverage further at a lower premium.</p></div></div><div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.8l4.8-5.6 3.6 2.8L18.4 7M14.6 7h3.8v3.8"/></svg></span><div><h4>Multiplier options</h4><p>Cover grows 2×–3× automatically with no claim bonus.</p></div></div><div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.6h7.2l4 4v12.8H6.6zM13.8 3.6v4h4M9.6 12h5.2M9.6 15.4h5.2M9.6 18.8h3.2"/></svg></span><div><h4>Right declaration</h4><p>Disclose medical history accurately to avoid claim rejection.</p></div></div><div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11.2a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3.6 20c0-3 2.4-5.2 5.4-5.2s5.4 2.2 5.4 5.2M15.6 5.8a2.9 2.9 0 0 1 0 5.6M17 14.8c2.1.4 3.4 2.2 3.4 4.6"/></svg></span><div><h4>Family floater</h4><p>Covers the entire family under one plan for greater flexibility.</p></div></div></div>
+    </div>
+  </section>
+
+<section class="band"><div><div class="k"><span class="bk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6a8.4 8.4 0 1 0 0 16.8 8.4 8.4 0 0 0 0-16.8zM12 7.8a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 0 0 0-8.4z"/></svg></span>Goal</div><div class="v">Adequate health cover of ₹40–50 lakh, expandable, for a worry-free life.</div></div><div><div class="k"><span class="bk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6a8.4 8.4 0 1 0 0 16.8 8.4 8.4 0 0 0 0-16.8zM12 7.4V12l3.2 2.2"/></svg></span>Time frame</div><div class="v">Ongoing</div></div><div><div class="k"><span class="bk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.4l7.4 2.9v5.5c0 4.5-3.1 7.5-7.4 8.4-4.3-.9-7.4-3.9-7.4-8.4V6.3zM8.8 12l2.2 2.2 4.2-4.4"/></svg></span>Remember</div><div class="v">Renew on time, enhance next, declare honestly.</div></div></section>
+
+  <footer class="footer">
+    <div class="f-lock">
+      <img src="../assets/images/logo.png" alt="">
+      <div class="f-name">IRAH SERVICES LLP<span>Guide · Grow · Secure</span></div>
+    </div>
+    <div class="f-sep"></div>
+    <div class="f-person">
+      <span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 11.6a3.8 3.8 0 1 0 0-7.6 3.8 3.8 0 0 0 0 7.6zM4.8 20.4c0-3.6 3.2-6 7.2-6s7.2 2.4 7.2 6"/></svg></span>
+      <div><div class="nm">Hari Kant Prasher</div><div class="rl">Managing Director &amp; Partner</div></div>
+    </div>
+    <div class="f-sep"></div>
+    <div class="f-contact">
+      <div><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.8 7l8.2 6 8.2-6"/></svg></span>harikant.irah@gmail.com</div>
+      <div><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.2 3.6h3.2l1.6 4-2 1.7a12.6 12.6 0 0 0 5.7 5.7l1.7-2 4 1.6v3.2a2 2 0 0 1-2.2 2A17.8 17.8 0 0 1 4.2 5.8a2 2 0 0 1 2-2.2z"/></svg></span>8558822528</div>
+    </div>
+    <div class="f-tag">
+      <div class="l1">Your Goals.<br>Our Commitment.</div>
+      <div class="l2">Financial Journey</div>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
